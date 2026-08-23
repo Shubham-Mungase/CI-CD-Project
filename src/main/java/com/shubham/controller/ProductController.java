@@ -9,7 +9,7 @@ public class ProductController {
 	@GetMapping("/product")
 	public String getProduct()
 	{
-		return "Laptop, Mobile, Keyboard, Mouse";
+		return "Laptop, Mobile, Keyboard, Mouse, Keypad";
 	}
 	
 
